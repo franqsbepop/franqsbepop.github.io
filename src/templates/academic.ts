@@ -79,8 +79,8 @@ ${section({
   id: 'education',
   num: n('education'),
   label: label('education'),
-  title: 'From Lancaster to Amsterdam and Lisbon',
-  lead: 'A mathematics degree in England, a master’s in stochastics and financial mathematics in Amsterdam, and a joint doctorate between Lisbon and Amsterdam.',
+  title: 'Education',
+  lead: 'Mathematics at Lancaster, stochastics and financial mathematics in Amsterdam, and now a joint PhD between Lisbon and Amsterdam.',
   body: educationTimeline(education),
 })}
 ${section({
